@@ -12,9 +12,11 @@ We (i) measure transmission vs. nominal stops,
 and (iii) provide a fully reproducible pipeline.
 
 **Key findings**
-- Transmission closely follows **T ≈ 2⁻ⁿ** with small deviations at higher densities.
-- Color neutrality drifts with density; **warm vs. cool** illuminants bias differently.
+- Transmission falls more slowly than the ideal T = 2⁻ⁿ: the log₂ T fit over ND0–ND5 has slope −0.742 (ideal −1), and ND5 reaches about 3.9 stops instead of 5. The shortfall is concentrated at the lowest settings (`figs/ND_attenuation_screen.png`).
+- Color balance shifts warm with density, much more under ~6000 K than ~3000 K: at ND5, R/G rises by 12.9% and B/G falls by 22.8% at 3000 K, versus +58.4% and −55.6% at 6000 K (`data/color_shifts_summary.csv`). The ΔE*ab curves against ND0 include the lightness drop from attenuation, so they are not a pure color-shift measure.
 - All figures and CSVs are reproducible via scripts in `code/`.
+
+**Erratum (Berkeley Scientific Journal, Fall 2025).** Table B, the Figure 2 caption and the related discussion swap the R/G and B/G shifts. The data in this repository show R/G increasing and B/G decreasing with density, i.e. a shift toward warmer (redder) tones, not a bluish shift.
 
 ## Results (quick view)
 <p float="left">
